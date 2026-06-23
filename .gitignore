@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# R
+.Rhistory
+.Rproj.user/
+.RData
+
+# console logs a user may create when redirecting script output
+*_log.txt
