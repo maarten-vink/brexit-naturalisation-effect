@@ -149,7 +149,6 @@ who is solely responsible for the analysis, interpretation, and any errors.
 ----------------------------------------------------------------------------
 8. CITATION AND CONTACT
 ----------------------------------------------------------------------------
-Cite this unpublished pre-print of the paper as: Maarten Vink, "The Brexit naturalisation effect: citizenship choices after
-the referendum", pre-print, June 2026).
+Cite this unpublished pre-print of the paper as: Maarten Vink, "The Brexit naturalisation effect: citizenship choices after the referendum", pre-print, June 2026).
 
 Contact: maarten.vink@eui.eu
